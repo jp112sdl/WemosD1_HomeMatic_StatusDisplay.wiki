@@ -3,6 +3,7 @@
 - Hardware:
   - [Bauteile](Bauteile)
   - [Verdrahtung](Verdrahtung)
+  - [Gehäuse](Housing)
 - [allgemeine Funktionsübersicht](Funktionsübersicht)
   - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
   - [UDP-Steuerung](UDP_Steuerung)
