@@ -1,5 +1,8 @@
 ### [Startseite](Home)
 ### Funktionsbeschreibung
+- Hardware:
+  - [Bauteile](Bauteile)
+  - [Verdrahtung](Verdrahtung)
 - [allgemeine Funktionsübersicht](Funktionsübersicht)
   - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
   - [UDP-Steuerung](UDP_Steuerung)
