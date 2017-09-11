@@ -14,6 +14,8 @@ In der Navigationsleiste findet ihr alle nötigen Schritte und Informationen
 - Zuweisung einer festen IP für den Wemos D1 mini
 - Installiertes [CUxD](https://github.com/jens-maus/cuxd/releases) Addon und ein erstelltes [Exec-Device](http://www.christian-luetgens.de/homematic/cuxd/installation/Installation.htm)
 
+Wer "Danke" sagen möchte (in Form einer kleinen Spende), kann gern hier klicken: [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UBX8NFNYVWW8N)
+
 # Viel Spaß beim Nachbauen!
 
 
