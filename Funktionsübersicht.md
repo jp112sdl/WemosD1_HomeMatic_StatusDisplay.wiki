@@ -1,4 +1,3 @@
-# Funktionsweise:
 ## 1. Steuerung über die WebUI
 In der HomeMatic Zentrale werden virtuelle (CUxD-)Dimmer erstellt.
 Die Dimmerwerte entpsrechen in 10er-Schritten den 10 konfigurierten Farbwerten des StatusDisplays.<br>
