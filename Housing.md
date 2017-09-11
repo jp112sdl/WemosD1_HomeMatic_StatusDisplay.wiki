@@ -1,0 +1,6 @@
+### Frontplatte:
+Eine Vorlage für den 3D-Druck der Frontplatte könnt ihr hier herunterladen: [Front.stl](https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/Front.stl)
+### Grundplatte:
+Eine Vorlage für den 3D-Druck der Frontplatte könnt ihr hier herunterladen: [Grundplatte.stl](https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/Grundplatte.stl)
+### Rasterplatte (um das Beschriftungsblatt zu fixieren):
+Eine Vorlage für den 3D-Druck der Frontplatte könnt ihr hier herunterladen: [Rasterplatte.stl](https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/Rasterplatte.stl)
