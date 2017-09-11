@@ -37,11 +37,11 @@ Nachdem man sich mit diesem verbunden hat, öffnet sich automatisch das Konfigur
 Geschieht dies nicht nach ein paar Sekunden, ist im Browser die Seite http://192.168.4.1 aufzurufen.
 
 Es erscheint:<br>
-<img src="Images/config_start.png" width="450">
+<img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/config_start.png" width="450">
 
 
 "Konfigurieren" wählen. Es erscheint:<br>
-<img src="Images/config_leer.png" width="300"><img src="Images/config_beispiel.png" width="300">
+<img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/config_leer.png" width="300"><img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/config_beispiel.png" width="300">
 
 _(evtl. lade ich mal 2 gleichgroße Bilder hoch) ;)_
 
