@@ -2,7 +2,8 @@
 <img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/CUxD_Exec_erstellen.png">
 
 ### Erstellen eines neuen CUxD Dimmers<br>
-<img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/CUxD_Dimmer_erstellen.png">
+<img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/CUxD_Dimmer_erstellen.png"><br>
+**Das Bild ist nur exemplarisch. Es sind alle Dimmerkanäle (1 - 16) im WENN-Block als Bedingung hinzuzufügen**
 
 ### Erstellen eines Programms<br>
 <img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/HomeMatic_Programm.png">
