@@ -2,7 +2,7 @@
 - [allgemeine Funktionsübersicht](Funktionsübersicht)
   - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
   - [UDP-Steuerung](UDP_Steuerung)
-  - [Helligkeit] der LEDs
+  - [Helligkeit] der LEDs(LED_Helligkeit)
 - Hardware:
   - [Bauteile](Bauteile)
   - [Verdrahtung](Verdrahtung)
