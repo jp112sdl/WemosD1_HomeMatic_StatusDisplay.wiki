@@ -1,0 +1,2 @@
+# Einstellen der LED-Helligkeit
+Um die Helligkeit der LEDs einzustellen, ist lediglich der Taster (angeschlossen an D1) zu drücken.<br>Die Helligkeit wird dann schrittweise erhöht.<br>Bei Überschreiten der maximalen Helligkeit beginnt der Zyklus wieder von vorn, bei der geringsten Helligkeit.
