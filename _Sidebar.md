@@ -8,6 +8,7 @@
   - [Verdrahtung](Verdrahtung)
   - [Gehäuse](Housing)
 - [Flashen der Firmware](Flashen_der_Firmware)
+  - [Updaten der Firmware](Updaten_der_Firmware)
 - [(Erst-)Konfiguration](Display_Konfiguration)
   - [ändern von Einstellungen](Einstellungen)
 - [Einbindung in HomeMatic](Homematic)
