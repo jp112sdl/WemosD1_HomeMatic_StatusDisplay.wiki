@@ -9,4 +9,5 @@
   - [Gehäuse](Housing)
 - [Flashen der Firmware](Flashen_der_Firmware)
 - [(Erst-)Konfiguration](Display_Konfiguration)
+  - [ändern von Einstellungen](Einstellungen)
 - [Einbindung in HomeMatic](Homematic)
