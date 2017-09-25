@@ -19,15 +19,15 @@ Es erscheint:<br>
 <img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/config_beispiel.png" width="600">
 
 **Erklärung der Angaben:**
-- SSID / WLAN-Key = Zugangsdaten zum heimischen WLAN
+- `SSID / WLAN-Key` = Zugangsdaten zum heimischen WLAN
   - wenn eine statische IP festgelegt werden soll, kann man diese am unteren Ende der Konfigurationsseite eingeben
-- IP der CCU2: IP der CCU2 :) 
-- Gerätename: Name des CUxD Dimmers. Im Beispiel oben: "StatusDisplay"
-- Boot: Lade Werte von CCU: wenn aktiviert, werden beim Hochfahren des Statusdisplays die letzten LED-Zustände von der CCU abgerufen
-- Anzahl LEDs: Im "Normalfall" **16** - wer weniger oder mehr LEDs benutzen möchte, kann dies hier festlegen
-- RGB Reihenfolge: Wenn die gewünschte Farbe nicht der tatsächlichen, von der LED wiedergegebenen Farbe entspricht, ist der Wert zu ändern. **Die meisten WS2812B LEDs verwenden jedoch "GRB".** 
-- Farbe für Dimmer ...: hier legt man fest, welcher CUxD Dimmerwert (in 10er Schritten) mit welcher LED Farbe angezeigt werden soll. Die Farben sind in HEX-Werten ohne führende "#" anzugeben. Um die Farben zu "finden" gibt es online [Farbpaletten](http://htmlcolorcodes.com)<br>Es kann auch der Farbwähler-Button geklickt werden. Es öffnet sich ein Farbwähler.
-- Blinken für Dimmerwerte ab...: Man kann aus den 10 definierten Farben einen Anteil verwenden, der die LED blinken lässt.<br>
+- `IP der CCU2`: IP der CCU2 :) 
+- `Gerätename`: Name des CUxD Dimmers. Im Beispiel oben: "StatusDisplay"
+- `Boot: Lade Werte von CCU`: wenn aktiviert, werden beim Hochfahren des Statusdisplays die letzten LED-Zustände von der CCU abgerufen
+- `Anzahl LEDs`: Im "Normalfall" **16** - wer weniger oder mehr LEDs benutzen möchte, kann dies hier festlegen
+- `RGB Reihenfolge`: Wenn die gewünschte Farbe nicht der tatsächlichen, von der LED wiedergegebenen Farbe entspricht, ist der Wert zu ändern.<br>**Die meisten WS2812B LEDs verwenden jedoch "GRB".** 
+- `Farbe für Dimmer...`: hier legt man fest, welcher CUxD Dimmerwert (in 10er Schritten) mit welcher LED Farbe angezeigt werden soll. Die Farben sind in HEX-Werten ohne führende "#" anzugeben. Um die Farben zu "finden" gibt es online [Farbpaletten](http://htmlcolorcodes.com)<br>Es kann auch der Farbwähler-Button geklickt werden. Es öffnet sich ein Farbwähler.
+- `Blinken für Dimmerwerte ab...`: Man kann aus den 10 definierten Farben einen Anteil verwenden, der die LED blinken lässt.<br>
 Beispiel:<br>
   - Wenn man 10 feste Farben möchte, dann trägt man eine 11 ein. Alle 10 Farben werden statisch leuchtend angezeigt.<br>
   - Wenn man alle 10 Farben blinken lassen möchte, ist dort eine 1 einzutragen. Egal welchen Wert man nun am CUxD Dimmer einstellt - die LED wird immer in der jeweiligen Farbe blinken.<br>
