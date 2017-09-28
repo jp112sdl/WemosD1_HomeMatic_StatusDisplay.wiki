@@ -13,7 +13,6 @@ Das Skript im DANN-Block (die IP-Adresse ist entsprechend anzupassen!):
 string displayIP = "192.168.1.99";
 string channel = dom.GetObject(((dom.GetObject("$src$")).Channel())).Name();
 real r = dom.GetObject("$src$").Value();
-r = r + 0.0000001;
 
 integer val = ( r * 10).ToInteger();
 integer ledNum = channel.StrValueByIndex(":", 1).ToInteger();
