@@ -8,7 +8,7 @@
   - [Verdrahtung](Verdrahtung)
   - Gehäuse
     - [Version 1](Housing)
-    - Gehäuse-Alternative von [Markus Wagener](Housing_MW)
+    - Variante von [Markus Wagener](Housing_MW)
 - [Flashen der Firmware](Flashen_der_Firmware)
   - [Updaten der Firmware](Updaten_der_Firmware)
 - [(Erst-)Konfiguration](Display_Konfiguration)
