@@ -6,6 +6,6 @@
 
 
 ### Download der 3D-Druckdateien:
-[StatusDisplay.stl](https://raw.githubusercontent.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/mw/mw_StatusDisplay.stl)
+[StatusDisplay.stl](https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/raw/master/Images/mw/mw_StatusDisplay.stl)
 
-[StatusDisplay-Teil2.stl](https://raw.githubusercontent.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/mw/mw_StatusDisplay-teil-2.stl)
+[StatusDisplay-Teil2.stl](https://raw.githubusercontent.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/raw/master/Images/mw/mw_StatusDisplay-teil-2.stl)
