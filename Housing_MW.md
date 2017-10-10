@@ -10,5 +10,4 @@
 
 [StatusDisplay-Teil2.stl](https://raw.githubusercontent.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/raw/master/Images/mw/mw_StatusDisplay-teil-2.stl)
 
-[Rasterplatte.stl]
-(https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/raw/master/Images/Rasterplatte.stl)(Abdeckung für die Beschriftung)
+[Rasterplatte.stl](https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/raw/master/Images/Rasterplatte.stl) (Abdeckung für die Beschriftung)
