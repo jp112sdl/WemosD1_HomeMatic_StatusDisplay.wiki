@@ -13,5 +13,6 @@
   - [Updaten der Firmware](Updaten_der_Firmware)
 - [(Erst-)Konfiguration](Display_Konfiguration)
   - [ändern von Einstellungen](Einstellungen)
+  - (16 Taster Variante): ["Anlernen" der Taster ](16Taster_anlernen)
 - [Einbindung in HomeMatic](Homematic)
-  - optional: [Einbindung der 16 Taster](Homematic_16Taster)
+  - (16 Taster Variante): [Einbindung der 16 Taster](Homematic_16Taster)
