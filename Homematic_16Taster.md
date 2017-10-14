@@ -6,3 +6,5 @@ Der Name des Tasters setzt sich zusammen aus dem konfigurierten Displaynamen (si
 _Beispiel: Heißt das Display "AnzeigeWohnzimmer", so ist das CUxD Tasterdevice mit dem Namen "AnzeigeWohnzimmerTaster" zu benennen._
 
 Die einzelnen Kanäle des CUxD Gerätes können nun in Programmen als Auslöser (kurzer / langer Tastendruck sind möglich!) verwendet werden.
+<br><br>
+<img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/taster_programm.png"><br>
