@@ -14,3 +14,4 @@
 - [(Erst-)Konfiguration](Display_Konfiguration)
   - [ändern von Einstellungen](Einstellungen)
 - [Einbindung in HomeMatic](Homematic)
+  - optional [Einbindung der 16 Taster]
