@@ -9,9 +9,10 @@ Es leuchtet die 2. LED rot. Es ist nun der 2. Taster zu drücken.<br>
 ... <br>
 Diese Prozedur ist für alle 16 Taster nachfolgend durchzuführen.<br>
 Nach Abschluss dieser Routine wird der ursprüngliche LED Zustand wiederhergestellt.<br>
-Beispiel: Tasterleiste neben dem Display<br>
+_Beispiel: Tasterleiste neben dem Display_<br>
+_Der 4. Taster wartet darauf, gedrückt zu werden_<br>
 <img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/taster_config.jpg" width="300"><br>
 
 
-Beispiel: Montierte Tasterleisten am Display<br>
+_Beispiel: Montierte Tasterleisten am Display_<br>
 <img src="https://github.com/jp112sdl/WemosD1_HomeMatic_StatusDisplay/blob/master/Images/taster_montiert.jpg"><br>
