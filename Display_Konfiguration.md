@@ -24,6 +24,7 @@ Es erscheint:<br>
 - `IP der CCU2`: IP der CCU2 :) 
 - `Gerätename`: Name des CUxD Dimmers. Im Beispiel oben: "StatusDisplay"
 - `Boot: Lade Werte von CCU`: wenn aktiviert, werden beim Hochfahren des Statusdisplays die letzten LED-Zustände von der CCU abgerufen
+- `BWM an CCU senden`: Zusätzlich zum Aufwecken des Displays kann die Bewegungserkennung auch an die CCU gesendet werden.<br>In der CCU muss dafür eine Systemvariable vom Typ "Logikwert" angelegt werden.<br>Der Name dieser Systemvariable setzt sich zusammen auf `Gerätename` und dem Zusatz `BWM`.<br>analog Beispiel oben: StatusDisplayBWM
 - `Anzahl LEDs`: Im "Normalfall" **16** - wer weniger oder mehr LEDs benutzen möchte, kann dies hier festlegen
 - `RGB Reihenfolge`: Wenn die gewünschte Farbe nicht der tatsächlichen, von der LED wiedergegebenen Farbe entspricht, ist der Wert zu ändern.<br>**Die meisten WS2812B LEDs verwenden jedoch "GRB".** 
 - `Farbe für Dimmer...`: hier legt man fest, welcher CUxD Dimmerwert (in 10er Schritten) mit welcher LED Farbe angezeigt werden soll. Die Farben sind in HEX-Werten ohne führende "#" anzugeben. Um die Farben zu "finden" gibt es online [Farbpaletten](http://htmlcolorcodes.com)<br>Es kann auch der Farbwähler-Button geklickt werden. Es öffnet sich ein Farbwähler.
