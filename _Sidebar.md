@@ -8,8 +8,9 @@
   - [Verdrahtung](Verdrahtung)
   - Gehäuse
     - [Version 1](Housing)
-    - Variante von [Markus](Housing_MW)
-    - Variante von [Alexander](Housing_AS)
+    - [Variante von Markus](Housing_MW)
+    - [Variante von Alexander](Housing_AS)
+    - [Variante von Silvio](Housing_S1)
 - [Flashen der Firmware](Flashen_der_Firmware)
   - [Updaten der Firmware](Updaten_der_Firmware)
 - [(Erst-)Konfiguration](Display_Konfiguration)
